@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T07:05:37+01:00",
+ "generated_at": "2026-11-29T18:05:31+01:00",
  "plan_date": "2026-11-29",
  "artifact": "https://claude.ai/artifact/3TGC2HCfZppYEc8S6NZPeP",
  "tag": [
@@ -25,7 +25,7 @@
    "sender": "Sky",
    "top": true,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "2026-11-29_1500_sassuolo-neapel",
@@ -73,7 +73,7 @@
    "sender": "Sky",
    "top": true,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "2026-11-29_1900_ravens-texans",
@@ -133,7 +133,7 @@
    "sender": "League Pass",
    "top": true,
    "fav": true,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "2026-11-29_0220_raiders-browns",
@@ -157,7 +157,7 @@
    "sender": "League Pass",
    "top": true,
    "fav": true,
-   "glocke": true
+   "glocke": false
   }
  ],
  "woche": [
@@ -459,7 +459,7 @@
    "sender": "Sky",
    "top": true,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-so-1700-grosser-preis-von-katar",
@@ -483,7 +483,7 @@
    "sender": "Sky",
    "top": true,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-so-1900-ravens-texans",
@@ -519,7 +519,7 @@
    "sender": "League Pass",
    "top": true,
    "fav": true,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-so-0220-raiders-browns",
@@ -543,7 +543,7 @@
    "sender": "League Pass",
    "top": true,
    "fav": true,
-   "glocke": true
+   "glocke": false
   }
  ]
 }
