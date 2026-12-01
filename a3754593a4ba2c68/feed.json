@@ -1,18 +1,78 @@
 {
- "generated_at": "2026-11-30T07:06:12+01:00",
- "plan_date": "2026-11-30",
+ "generated_at": "2026-12-01T07:05:56+01:00",
+ "plan_date": "2026-12-01",
  "artifact": "https://claude.ai/artifact/3TGC2HCfZppYEc8S6NZPeP",
  "tag": [
   {
-   "id": "2026-11-30_0215_panthers-buccaneers",
-   "start": "2026-12-01T02:15:00+01:00",
-   "ende": "2026-12-01T05:35:00+01:00",
-   "sport": "nfl",
-   "titel": "Panthers @ Buccaneers",
-   "wettbewerb": "NFL Monday Night",
+   "id": "2026-12-01_1800_stuttgart-dynamo-dresden",
+   "start": "2026-12-01T18:00:00+01:00",
+   "ende": "2026-12-01T19:55:00+01:00",
+   "sport": "fb",
+   "titel": "Stuttgart – Dynamo Dresden",
+   "wettbewerb": "DFB-Pokal · Achtelfinale",
+   "sender": "RTL · Sky",
+   "top": false,
+   "fav": false,
+   "glocke": false
+  },
+  {
+   "id": "2026-12-01_1800_holstein-kiel-1-fc-koln",
+   "start": "2026-12-01T18:00:00+01:00",
+   "ende": "2026-12-01T19:55:00+01:00",
+   "sport": "fb",
+   "titel": "Holstein Kiel – 1. FC Köln",
+   "wettbewerb": "DFB-Pokal · Achtelfinale",
+   "sender": "Sky",
+   "top": false,
+   "fav": false,
+   "glocke": false
+  },
+  {
+   "id": "2026-12-01_2045_bayern-hertha-bsc",
+   "start": "2026-12-01T20:45:00+01:00",
+   "ende": "2026-12-01T22:40:00+01:00",
+   "sport": "fb",
+   "titel": "Bayern – Hertha BSC",
+   "wettbewerb": "DFB-Pokal · Achtelfinale",
    "sender": "RTL · Sky",
    "top": true,
+   "fav": true,
+   "glocke": true
+  },
+  {
+   "id": "2026-12-01_2045_gladbach-darmstadt",
+   "start": "2026-12-01T20:45:00+01:00",
+   "ende": "2026-12-01T22:40:00+01:00",
+   "sport": "fb",
+   "titel": "Gladbach – Darmstadt",
+   "wettbewerb": "DFB-Pokal · Achtelfinale",
+   "sender": "Sky",
+   "top": false,
    "fav": false,
+   "glocke": false
+  },
+  {
+   "id": "2026-12-01_0230_rockets-raptors",
+   "start": "2026-12-02T02:30:00+01:00",
+   "ende": "2026-12-02T05:00:00+01:00",
+   "sport": "nba",
+   "titel": "Rockets – Raptors",
+   "wettbewerb": "NBA",
+   "sender": "League Pass",
+   "top": true,
+   "fav": true,
+   "glocke": true
+  },
+  {
+   "id": "2026-12-01_0500_trail-blazers-timberwolves",
+   "start": "2026-12-02T05:00:00+01:00",
+   "ende": "2026-12-02T07:30:00+01:00",
+   "sport": "nba",
+   "titel": "Trail Blazers – Timberwolves",
+   "wettbewerb": "NBA",
+   "sender": "League Pass",
+   "top": true,
+   "fav": true,
    "glocke": true
   }
  ],
@@ -36,7 +96,7 @@
    "sport": "fb",
    "titel": "Stuttgart – Dynamo Dresden",
    "wettbewerb": "DFB-Pokal · Achtelfinale",
-   "sender": "Sender unbestätigt",
+   "sender": "RTL · Sky",
    "top": false,
    "fav": false,
    "glocke": false
@@ -48,7 +108,7 @@
    "sport": "fb",
    "titel": "Bayern – Hertha BSC",
    "wettbewerb": "DFB-Pokal · Achtelfinale",
-   "sender": "RTL",
+   "sender": "RTL · Sky",
    "top": true,
    "fav": true,
    "glocke": true
@@ -60,7 +120,7 @@
    "sport": "fb",
    "titel": "Gladbach – Darmstadt",
    "wettbewerb": "DFB-Pokal · Achtelfinale",
-   "sender": "Sender unbestätigt",
+   "sender": "Sky",
    "top": false,
    "fav": false,
    "glocke": false
@@ -96,7 +156,7 @@
    "sport": "fb",
    "titel": "Leverkusen – RB Leipzig",
    "wettbewerb": "DFB-Pokal · Achtelfinale",
-   "sender": "Sender unbestätigt",
+   "sender": "ZDF · Sky",
    "top": false,
    "fav": false,
    "glocke": false
@@ -120,7 +180,7 @@
    "sport": "fb",
    "titel": "Eintracht Frankfurt – Dortmund",
    "wettbewerb": "DFB-Pokal · Achtelfinale",
-   "sender": "Sender unbestätigt",
+   "sender": "ARD · Sky",
    "top": true,
    "fav": false,
    "glocke": true
