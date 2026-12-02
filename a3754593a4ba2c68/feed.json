@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T07:05:42+01:00",
+ "generated_at": "2026-12-02T12:06:20+01:00",
  "plan_date": "2026-12-02",
  "artifact": "https://claude.ai/artifact/3TGC2HCfZppYEc8S6NZPeP",
  "tag": [
@@ -49,7 +49,7 @@
    "sender": "ARD · Sky",
    "top": true,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "2026-12-02_2045_bochum-augsburg",
@@ -85,7 +85,7 @@
    "sender": "League Pass",
    "top": true,
    "fav": true,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "2026-12-02_0430_clippers-timberwolves",
@@ -97,7 +97,7 @@
    "sender": "League Pass",
    "top": true,
    "fav": true,
-   "glocke": true
+   "glocke": false
   }
  ],
  "woche": [
@@ -207,7 +207,7 @@
    "sender": "ARD · Sky",
    "top": true,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-mi-2115-brentford-arsenal",
@@ -231,7 +231,7 @@
    "sender": "League Pass",
    "top": true,
    "fav": true,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-mi-0430-clippers-timberwolves",
@@ -243,7 +243,7 @@
    "sender": "League Pass",
    "top": true,
    "fav": true,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-do-0215-chiefs-rams",
