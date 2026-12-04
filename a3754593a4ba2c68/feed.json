@@ -1,30 +1,42 @@
 {
- "generated_at": "2026-12-03T07:06:48+01:00",
- "plan_date": "2026-12-03",
+ "generated_at": "2026-12-04T07:06:12+01:00",
+ "plan_date": "2026-12-04",
  "artifact": "https://claude.ai/artifact/3TGC2HCfZppYEc8S6NZPeP",
  "tag": [
   {
-   "id": "2026-12-03_2100_tottenham-fulham",
-   "start": "2026-12-03T21:00:00+01:00",
-   "ende": "2026-12-03T22:55:00+01:00",
-   "sport": "fb",
-   "titel": "Tottenham – Fulham",
-   "wettbewerb": "Premier League",
+   "id": "2026-12-04_1200_qualifying",
+   "start": "2026-12-04T12:00:00+01:00",
+   "ende": "2026-12-04T13:00:00+01:00",
+   "sport": "f1",
+   "titel": "Qualifying",
+   "wettbewerb": "Formel 2 · Abu Dhabi",
    "sender": "Sky",
-   "top": false,
-   "fav": false,
-   "glocke": false
-  },
-  {
-   "id": "2026-12-03_0215_chiefs-rams",
-   "start": "2026-12-04T02:15:00+01:00",
-   "ende": "2026-12-04T05:35:00+01:00",
-   "sport": "nfl",
-   "titel": "Chiefs @ Rams",
-   "wettbewerb": "NFL · Week 13 · TNF",
-   "sender": "RTL / Sky (unbestätigt)",
    "top": true,
    "fav": false,
+   "glocke": true
+  },
+  {
+   "id": "2026-12-04_1800_schweden-deutschland",
+   "start": "2026-12-04T18:00:00+01:00",
+   "ende": "2026-12-04T20:00:00+01:00",
+   "sport": "ot",
+   "titel": "Schweden – Deutschland",
+   "wettbewerb": "Handball-EM Frauen · Gruppe F",
+   "sender": "ZDF",
+   "top": true,
+   "fav": false,
+   "glocke": true
+  },
+  {
+   "id": "2026-12-04_2030_bayern-paderborn",
+   "start": "2026-12-04T20:30:00+01:00",
+   "ende": "2026-12-04T22:25:00+01:00",
+   "sport": "fb",
+   "titel": "Bayern – Paderborn",
+   "wettbewerb": "Bundesliga · 12. Spieltag",
+   "sender": "Sky",
+   "top": true,
+   "fav": true,
    "glocke": true
   }
  ],
