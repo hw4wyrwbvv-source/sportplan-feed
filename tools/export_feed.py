@@ -81,6 +81,8 @@ def main():
     tag = []
     for sec in js_array(tag_html, "D"):
         for e in sec["ev"]:
+            if not e[0][:2].isdigit():
+                continue  # Zeit offen
             hh = int(e[0][:2])
             d = pd + timedelta(days=1) if (sec.get("id") == "nacht" or hh < 6) else pd
             tag.append(ev(e, d, pd, alerts))
@@ -93,8 +95,13 @@ def main():
         yr = pd.year + (1 if mo < pd.month - 6 else 0)
         base = date(yr, mo, dd)
         for e in sec["ev"]:
+            if not e[0][:2].isdigit():
+                continue  # Zeit offen
             nt = (e[1] or "").lower()
             nacht = "nacht" in nt or (int(e[0][:2]) < 6 and "früh" not in nt)
+            m_n = re.search(r"nacht\s+(\w\w)/(\w\w)", nt)
+            if m_n and m_n.group(2) == sec.get("dow", "").lower() and m_n.group(1) != m_n.group(2):
+                nacht = False  # Nacht-Eintrag steht unter dem Tag, an dem er tatsaechlich laeuft
             woche.append(ev(e, base + timedelta(days=1) if nacht else base, base, alerts, sec["id"]))
 
     tag.sort(key=lambda e: e["start"]); woche.sort(key=lambda e: e["start"])
