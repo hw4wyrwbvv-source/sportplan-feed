@@ -1,42 +1,18 @@
 {
- "generated_at": "2026-12-14T07:06:34+01:00",
- "plan_date": "2026-12-14",
+ "generated_at": "2026-12-15T07:05:52+01:00",
+ "plan_date": "2026-12-15",
  "artifact": "https://claude.ai/artifact/3TGC2HCfZppYEc8S6NZPeP",
  "tag": [
   {
-   "id": "2026-12-14_2100_hull-city-tottenham",
-   "start": "2026-12-14T21:00:00+01:00",
-   "ende": "2026-12-14T22:55:00+01:00",
-   "sport": "fb",
-   "titel": "Hull City – Tottenham",
-   "wettbewerb": "Premier League",
-   "sender": "Sky",
-   "top": false,
+   "id": "2026-12-15_2030_kroatien-deutschland",
+   "start": "2026-12-15T20:30:00+01:00",
+   "ende": "2026-12-15T22:30:00+01:00",
+   "sport": "ot",
+   "titel": "Kroatien – Deutschland",
+   "wettbewerb": "Handball-EM Frauen · Hauptrunde",
+   "sender": "ZDF · Joyn",
+   "top": true,
    "fav": false,
-   "glocke": false
-  },
-  {
-   "id": "2026-12-14_0100_charlotte-hornets-toronto-raptors",
-   "start": "2026-12-15T01:00:00+01:00",
-   "ende": "2026-12-15T03:30:00+01:00",
-   "sport": "nba",
-   "titel": "Charlotte Hornets – Toronto Raptors",
-   "wettbewerb": "NBA",
-   "sender": "NBA League Pass",
-   "top": true,
-   "fav": true,
-   "glocke": true
-  },
-  {
-   "id": "2026-12-14_0300_utah-jazz-minnesota-timberwolves",
-   "start": "2026-12-15T03:00:00+01:00",
-   "ende": "2026-12-15T05:30:00+01:00",
-   "sport": "nba",
-   "titel": "Utah Jazz – Minnesota Timberwolves",
-   "wettbewerb": "NBA",
-   "sender": "NBA League Pass",
-   "top": true,
-   "fav": true,
    "glocke": true
   }
  ],
@@ -84,7 +60,7 @@
    "sport": "ot",
    "titel": "Kroatien – Deutschland",
    "wettbewerb": "Handball-EM Frauen · Hauptrunde",
-   "sender": "ARD/ZDF (unbestätigt) · Joyn",
+   "sender": "ZDF · Joyn",
    "top": true,
    "fav": false,
    "glocke": true
@@ -96,9 +72,21 @@
    "sport": "ot",
    "titel": "Niederlande – Deutschland",
    "wettbewerb": "Handball-EM Frauen · Hauptrunde",
-   "sender": "ARD/ZDF (unbestätigt) · Joyn",
+   "sender": "ZDF · Joyn",
    "top": true,
    "fav": false,
+   "glocke": true
+  },
+  {
+   "id": "w-mi-2100-liverpool-bournemouth",
+   "start": "2026-12-16T21:00:00+01:00",
+   "ende": "2026-12-16T22:55:00+01:00",
+   "sport": "fb",
+   "titel": "Liverpool – Bournemouth",
+   "wettbewerb": "Ligapokal · Viertelfinale",
+   "sender": "Sender unbestätigt",
+   "top": true,
+   "fav": true,
    "glocke": true
   },
   {
