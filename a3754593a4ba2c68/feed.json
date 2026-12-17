@@ -1,79 +1,31 @@
 {
- "generated_at": "2026-12-16T07:06:09+01:00",
- "plan_date": "2026-12-16",
+ "generated_at": "2026-12-17T07:06:15+01:00",
+ "plan_date": "2026-12-17",
  "artifact": "https://claude.ai/artifact/3TGC2HCfZppYEc8S6NZPeP",
  "tag": [
   {
-   "id": "2026-12-16_1700_paris-saint-germain-mamelodi-sundowns",
-   "start": "2026-12-16T17:00:00+01:00",
-   "ende": "2026-12-16T18:55:00+01:00",
+   "id": "2026-12-17_2100_kauno-zalgiris-sc-freiburg",
+   "start": "2026-12-17T21:00:00+01:00",
+   "ende": "2026-12-17T22:55:00+01:00",
    "sport": "fb",
-   "titel": "Paris Saint-Germain – Mamelodi Sundowns",
-   "wettbewerb": "FIFA Interkontinental-Pokal · Finale",
-   "sender": "Sender unbestätigt",
+   "titel": "Kauno Žalgiris – SC Freiburg",
+   "wettbewerb": "Conference League · 6. Spieltag",
+   "sender": "RTL · RTL+",
+   "top": true,
+   "fav": false,
+   "glocke": true
+  },
+  {
+   "id": "2026-12-17_0215_49ers-chargers",
+   "start": "2026-12-18T02:15:00+01:00",
+   "ende": "2026-12-18T05:35:00+01:00",
+   "sport": "nfl",
+   "titel": "49ers – Chargers",
+   "wettbewerb": "NFL Thursday Night · Week 15",
+   "sender": "Sender unbestätigt (NFL Game Pass bei DAZN)",
    "top": false,
    "fav": false,
    "glocke": false
-  },
-  {
-   "id": "2026-12-16_1800_niederlande-deutschland",
-   "start": "2026-12-16T18:00:00+01:00",
-   "ende": "2026-12-16T20:00:00+01:00",
-   "sport": "ot",
-   "titel": "Niederlande – Deutschland",
-   "wettbewerb": "Handball-EM Frauen · Hauptrunde",
-   "sender": "ZDF · Joyn",
-   "top": true,
-   "fav": false,
-   "glocke": true
-  },
-  {
-   "id": "2026-12-16_2015_u-a-humphries-bates-springer-bissell",
-   "start": "2026-12-16T20:15:00+01:00",
-   "ende": "2026-12-16T22:15:00+01:00",
-   "sport": "ot",
-   "titel": "u. a. Humphries – Bates, Springer – Bissell",
-   "wettbewerb": "Darts-WM · 1. Runde",
-   "sender": "SPORT1 · Joyn · DAZN",
-   "top": false,
-   "fav": false,
-   "glocke": false
-  },
-  {
-   "id": "2026-12-16_2100_liverpool-bournemouth",
-   "start": "2026-12-16T21:00:00+01:00",
-   "ende": "2026-12-16T22:55:00+01:00",
-   "sport": "fb",
-   "titel": "Liverpool – Bournemouth",
-   "wettbewerb": "Ligapokal · Viertelfinale",
-   "sender": "Sender unbestätigt",
-   "top": true,
-   "fav": true,
-   "glocke": true
-  },
-  {
-   "id": "2026-12-16_0130_raptors-spurs",
-   "start": "2026-12-17T01:30:00+01:00",
-   "ende": "2026-12-17T04:00:00+01:00",
-   "sport": "nba",
-   "titel": "Raptors – Spurs",
-   "wettbewerb": "NBA",
-   "sender": "NBA League Pass",
-   "top": true,
-   "fav": true,
-   "glocke": true
-  },
-  {
-   "id": "2026-12-16_0330_timberwolves-lakers",
-   "start": "2026-12-17T03:30:00+01:00",
-   "ende": "2026-12-17T06:00:00+01:00",
-   "sport": "nba",
-   "titel": "Timberwolves – Lakers",
-   "wettbewerb": "NBA",
-   "sender": "NBA League Pass",
-   "top": true,
-   "fav": true,
-   "glocke": true
   }
  ],
  "woche": [
@@ -180,7 +132,7 @@
    "sport": "nfl",
    "titel": "49ers – Chargers",
    "wettbewerb": "NFL Thursday Night",
-   "sender": "RTL (unbestätigt)",
+   "sender": "Sender unbestätigt",
    "top": false,
    "fav": false,
    "glocke": false
