@@ -1,31 +1,43 @@
 {
- "generated_at": "2026-12-17T07:06:15+01:00",
- "plan_date": "2026-12-17",
+ "generated_at": "2026-12-18T07:06:02+01:00",
+ "plan_date": "2026-12-18",
  "artifact": "https://claude.ai/artifact/3TGC2HCfZppYEc8S6NZPeP",
  "tag": [
   {
-   "id": "2026-12-17_2100_kauno-zalgiris-sc-freiburg",
-   "start": "2026-12-17T21:00:00+01:00",
-   "ende": "2026-12-17T22:55:00+01:00",
-   "sport": "fb",
-   "titel": "Kauno Žalgiris – SC Freiburg",
-   "wettbewerb": "Conference League · 6. Spieltag",
-   "sender": "RTL · RTL+",
+   "id": "2026-12-18_1745_ungarn-deutschland",
+   "start": "2026-12-18T17:45:00+01:00",
+   "ende": "2026-12-18T19:45:00+01:00",
+   "sport": "ot",
+   "titel": "Ungarn – Deutschland",
+   "wettbewerb": "Handball-EM Frauen · Halbfinale",
+   "sender": "ARD oder ZDF (unbestätigt) · Joyn",
    "top": true,
    "fav": false,
    "glocke": true
   },
   {
-   "id": "2026-12-17_0215_49ers-chargers",
-   "start": "2026-12-18T02:15:00+01:00",
-   "ende": "2026-12-18T05:35:00+01:00",
-   "sport": "nfl",
-   "titel": "49ers – Chargers",
-   "wettbewerb": "NFL Thursday Night · Week 15",
-   "sender": "Sender unbestätigt (NFL Game Pass bei DAZN)",
-   "top": false,
-   "fav": false,
-   "glocke": false
+   "id": "2026-12-18_2030_fc-bayern-werder-bremen",
+   "start": "2026-12-18T20:30:00+01:00",
+   "ende": "2026-12-18T22:25:00+01:00",
+   "sport": "fb",
+   "titel": "FC Bayern – Werder Bremen",
+   "wettbewerb": "Bundesliga · 14. Spieltag",
+   "sender": "SAT.1 · Joyn",
+   "top": true,
+   "fav": true,
+   "glocke": true
+  },
+  {
+   "id": "2026-12-18_0100_raptors-warriors",
+   "start": "2026-12-19T01:00:00+01:00",
+   "ende": "2026-12-19T03:30:00+01:00",
+   "sport": "nba",
+   "titel": "Raptors – Warriors",
+   "wettbewerb": "NBA",
+   "sender": "NBA League Pass",
+   "top": true,
+   "fav": true,
+   "glocke": true
   }
  ],
  "woche": [
@@ -136,6 +148,18 @@
    "top": false,
    "fav": false,
    "glocke": false
+  },
+  {
+   "id": "w-fr-1745-ungarn-deutschland",
+   "start": "2026-12-18T17:45:00+01:00",
+   "ende": "2026-12-18T19:45:00+01:00",
+   "sport": "ot",
+   "titel": "Ungarn – Deutschland",
+   "wettbewerb": "Handball-EM Frauen · Halbfinale",
+   "sender": "ARD oder ZDF (unbestätigt) · Joyn",
+   "top": true,
+   "fav": false,
+   "glocke": true
   },
   {
    "id": "w-fr-2030-fc-bayern-werder-bremen",
