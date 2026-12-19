@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T07:06:14+01:00",
+ "generated_at": "2026-12-19T18:06:02+01:00",
  "plan_date": "2026-12-19",
  "artifact": "https://claude.ai/artifact/3TGC2HCfZppYEc8S6NZPeP",
  "tag": [
@@ -37,7 +37,7 @@
    "sender": "Sky",
    "top": true,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "2026-12-19_2045_as-rom-juventus",
@@ -243,7 +243,7 @@
    "sender": "Sky",
    "top": true,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-sa-2300-seahawks-eagles",
