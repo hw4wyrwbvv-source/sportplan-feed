@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:06:27+01:00",
+ "generated_at": "2026-12-20T12:05:50+01:00",
  "plan_date": "2026-12-20",
  "artifact": "https://claude.ai/artifact/3TGC2HCfZppYEc8S6NZPeP",
  "tag": [
@@ -13,7 +13,7 @@
    "sender": "DAZN (unbestätigt)",
    "top": false,
    "fav": false,
-   "glocke": false
+   "glocke": true
   },
   {
    "id": "2026-12-20_1730_arsenal-manchester-united",
@@ -37,7 +37,7 @@
    "sender": "ARD · Joyn",
    "top": true,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "2026-12-20_1900_steelers-ravens",
@@ -85,7 +85,7 @@
    "sender": "NBA League Pass",
    "top": true,
    "fav": true,
-   "glocke": true
+   "glocke": false
   }
  ],
  "woche": [
@@ -303,7 +303,7 @@
    "sender": "DAZN (unbestätigt)",
    "top": false,
    "fav": false,
-   "glocke": false
+   "glocke": true
   },
   {
    "id": "w-so-1800-deutschland-frankreich",
@@ -315,7 +315,7 @@
    "sender": "ARD · Joyn",
    "top": true,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-so-1900-steelers-ravens",
@@ -339,7 +339,7 @@
    "sender": "League Pass",
    "top": true,
    "fav": true,
-   "glocke": true
+   "glocke": false
   }
  ]
 }
