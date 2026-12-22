@@ -1,8 +1,20 @@
 {
- "generated_at": "2026-12-22T07:06:05+01:00",
+ "generated_at": "2026-12-22T20:15:50+01:00",
  "plan_date": "2026-12-22",
  "artifact": "https://claude.ai/artifact/3TGC2HCfZppYEc8S6NZPeP",
  "tag": [
+  {
+   "id": "2026-12-22_2100_inter-lazio",
+   "start": "2026-12-22T21:00:00+01:00",
+   "ende": "2026-12-22T22:55:00+01:00",
+   "sport": "fb",
+   "titel": "Inter – Lazio",
+   "wettbewerb": "Supercoppa Italiana",
+   "sender": "DAZN",
+   "top": true,
+   "fav": false,
+   "glocke": true
+  },
   {
    "id": "2026-12-22_0100_wizards-raptors",
    "start": "2026-12-23T01:00:00+01:00",
@@ -13,7 +25,7 @@
    "sender": "NBA League Pass",
    "top": true,
    "fav": true,
-   "glocke": true
+   "glocke": false
   }
  ],
  "woche": [
@@ -39,6 +51,18 @@
    "sender": "League Pass",
    "top": true,
    "fav": true,
+   "glocke": true
+  },
+  {
+   "id": "w-di-2100-inter-lazio",
+   "start": "2026-12-22T21:00:00+01:00",
+   "ende": "2026-12-22T22:55:00+01:00",
+   "sport": "fb",
+   "titel": "Inter – Lazio",
+   "wettbewerb": "Supercoppa Italiana",
+   "sender": "DAZN",
+   "top": true,
+   "fav": false,
    "glocke": true
   },
   {
