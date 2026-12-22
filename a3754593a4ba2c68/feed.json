@@ -1,26 +1,14 @@
 {
- "generated_at": "2026-12-21T07:06:11+01:00",
- "plan_date": "2026-12-21",
+ "generated_at": "2026-12-22T07:06:05+01:00",
+ "plan_date": "2026-12-22",
  "artifact": "https://claude.ai/artifact/3TGC2HCfZppYEc8S6NZPeP",
  "tag": [
   {
-   "id": "2026-12-21_2100_chelsea-aston-villa",
-   "start": "2026-12-21T21:00:00+01:00",
-   "ende": "2026-12-21T22:55:00+01:00",
-   "sport": "fb",
-   "titel": "Chelsea – Aston Villa",
-   "wettbewerb": "Premier League",
-   "sender": "Sky",
-   "top": true,
-   "fav": false,
-   "glocke": true
-  },
-  {
-   "id": "2026-12-21_0200_timberwolves-suns",
-   "start": "2026-12-22T02:00:00+01:00",
-   "ende": "2026-12-22T04:30:00+01:00",
+   "id": "2026-12-22_0100_wizards-raptors",
+   "start": "2026-12-23T01:00:00+01:00",
+   "ende": "2026-12-23T03:30:00+01:00",
    "sport": "nba",
-   "titel": "Timberwolves – Suns",
+   "titel": "Wizards – Raptors",
    "wettbewerb": "NBA",
    "sender": "NBA League Pass",
    "top": true,
