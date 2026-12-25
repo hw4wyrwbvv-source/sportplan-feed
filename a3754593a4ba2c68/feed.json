@@ -1,19 +1,103 @@
 {
- "generated_at": "2026-12-24T07:05:46+01:00",
- "plan_date": "2026-12-24",
+ "generated_at": "2026-12-25T07:05:55+01:00",
+ "plan_date": "2026-12-25",
  "artifact": "https://claude.ai/artifact/3TGC2HCfZppYEc8S6NZPeP",
  "tag": [
   {
-   "id": "2026-12-24_0215_eagles-texans",
-   "start": "2026-12-25T02:15:00+01:00",
-   "ende": "2026-12-25T05:35:00+01:00",
-   "sport": "nfl",
-   "titel": "Eagles – Texans",
-   "wettbewerb": "NFL",
-   "sender": "RTL · RTL+",
+   "id": "2026-12-25_1800_knicks-spurs",
+   "start": "2026-12-25T18:00:00+01:00",
+   "ende": "2026-12-25T20:30:00+01:00",
+   "sport": "nba",
+   "titel": "Knicks – Spurs",
+   "wettbewerb": "NBA Christmas",
+   "sender": "Sky (auch YouTube)",
    "top": true,
    "fav": false,
    "glocke": true
+  },
+  {
+   "id": "2026-12-25_1900_bears-packers",
+   "start": "2026-12-25T19:00:00+01:00",
+   "ende": "2026-12-25T22:20:00+01:00",
+   "sport": "nfl",
+   "titel": "Bears – Packers",
+   "wettbewerb": "NFL Christmas · Week 16",
+   "sender": "Netflix",
+   "top": true,
+   "fav": false,
+   "glocke": true
+  },
+  {
+   "id": "2026-12-25_2030_celtics-heat",
+   "start": "2026-12-25T20:30:00+01:00",
+   "ende": "2026-12-25T23:00:00+01:00",
+   "sport": "nba",
+   "titel": "Celtics – Heat",
+   "wettbewerb": "NBA Christmas",
+   "sender": "Sky",
+   "top": false,
+   "fav": false,
+   "glocke": false
+  },
+  {
+   "id": "2026-12-25_2230_broncos-bills",
+   "start": "2026-12-25T22:30:00+01:00",
+   "ende": "2026-12-26T01:50:00+01:00",
+   "sport": "nfl",
+   "titel": "Broncos – Bills",
+   "wettbewerb": "NFL Christmas · Week 16",
+   "sender": "Netflix",
+   "top": false,
+   "fav": false,
+   "glocke": false
+  },
+  {
+   "id": "2026-12-25_2300_lakers-76ers",
+   "start": "2026-12-25T23:00:00+01:00",
+   "ende": "2026-12-26T01:30:00+01:00",
+   "sport": "nba",
+   "titel": "Lakers – 76ers",
+   "wettbewerb": "NBA Christmas",
+   "sender": "Sky",
+   "top": false,
+   "fav": false,
+   "glocke": false
+  },
+  {
+   "id": "2026-12-25_0200_timberwolves-thunder",
+   "start": "2026-12-26T02:00:00+01:00",
+   "ende": "2026-12-26T04:30:00+01:00",
+   "sport": "nba",
+   "titel": "Timberwolves – Thunder",
+   "wettbewerb": "NBA Christmas",
+   "sender": "NBA League Pass",
+   "top": true,
+   "fav": true,
+   "glocke": true
+  },
+  {
+   "id": "2026-12-25_0215_seahawks-rams",
+   "start": "2026-12-26T02:15:00+01:00",
+   "ende": "2026-12-26T05:35:00+01:00",
+   "sport": "nfl",
+   "titel": "Seahawks – Rams",
+   "wettbewerb": "NFL Christmas · Week 16",
+   "sender": "NFL Game Pass",
+   "top": false,
+   "fav": false,
+   "glocke": false
+  },
+  {
+   "id": "2026-12-25_0430_warriors-nuggets",
+   "start": "2026-12-26T04:30:00+01:00",
+   "ende": "2026-12-26T07:00:00+01:00",
+   "sport": "nba",
+   "titel": "Warriors – Nuggets",
+   "wettbewerb": "NBA Christmas",
+   "sender": "NBA League Pass",
+   "top": false,
+   "fav": false,
+   "glocke": false
   }
  ],
  "woche": [
@@ -108,7 +192,7 @@
    "sport": "nba",
    "titel": "Knicks – Spurs",
    "wettbewerb": "NBA Christmas",
-   "sender": "League Pass",
+   "sender": "Sky",
    "top": false,
    "fav": false,
    "glocke": false
@@ -120,7 +204,7 @@
    "sport": "nfl",
    "titel": "Bears – Packers",
    "wettbewerb": "NFL Christmas · Week 16",
-   "sender": "Netflix (unbestätigt)",
+   "sender": "Netflix",
    "top": true,
    "fav": false,
    "glocke": true
@@ -132,7 +216,7 @@
    "sport": "nba",
    "titel": "Celtics – Heat",
    "wettbewerb": "NBA Christmas",
-   "sender": "League Pass",
+   "sender": "Sky",
    "top": false,
    "fav": false,
    "glocke": false
@@ -144,7 +228,7 @@
    "sport": "nfl",
    "titel": "Broncos – Bills",
    "wettbewerb": "NFL Christmas · Week 16",
-   "sender": "Netflix (unbestätigt)",
+   "sender": "Netflix",
    "top": false,
    "fav": false,
    "glocke": false
@@ -156,7 +240,7 @@
    "sport": "nba",
    "titel": "Lakers – 76ers",
    "wettbewerb": "NBA Christmas",
-   "sender": "League Pass",
+   "sender": "Sky",
    "top": false,
    "fav": false,
    "glocke": false
@@ -180,7 +264,7 @@
    "sport": "nfl",
    "titel": "Seahawks – Rams",
    "wettbewerb": "NFL Christmas · Week 16",
-   "sender": "Sender unbestätigt",
+   "sender": "NFL Game Pass",
    "top": false,
    "fav": false,
    "glocke": false
