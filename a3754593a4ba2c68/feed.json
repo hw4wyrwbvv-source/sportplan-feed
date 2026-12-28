@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:05:58+01:00",
+ "generated_at": "2026-12-28T18:05:45+01:00",
  "plan_date": "2026-12-28",
  "artifact": "https://claude.ai/artifact/3TGC2HCfZppYEc8S6NZPeP",
  "tag": [
@@ -23,9 +23,9 @@
    "titel": "Abfahrt Männer in Bormio",
    "wettbewerb": "Ski alpin",
    "sender": "ZDF · Eurosport",
-   "top": true,
+   "top": false,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "2026-12-28_1345_3-runde-mit-niko-springer",
@@ -35,9 +35,9 @@
    "titel": "3. Runde mit Niko Springer",
    "wettbewerb": "Darts-WM",
    "sender": "SPORT1 · DAZN",
-   "top": true,
+   "top": false,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "2026-12-28_1515_auftaktspringen-frauen-in-oberstdorf",
@@ -58,10 +58,10 @@
    "sport": "fb",
    "titel": "Globe Soccer Awards in Dubai",
    "wettbewerb": "Gala",
-   "sender": "DAZN (kostenlos)",
-   "top": true,
+   "sender": "DAZN",
+   "top": false,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "2026-12-28_1745_qualifikation-manner-in-oberstdorf",
@@ -71,9 +71,9 @@
    "titel": "Qualifikation Männer in Oberstdorf",
    "wettbewerb": "Vierschanzentournee",
    "sender": "ZDF",
-   "top": true,
+   "top": false,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "2026-12-28_2015_3-runde-mit-humphries-und-van-veen",
@@ -83,9 +83,9 @@
    "titel": "3. Runde mit Humphries und van Veen",
    "wettbewerb": "Darts-WM",
    "sender": "SPORT1 · DAZN",
-   "top": true,
+   "top": false,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "2026-12-28_0130_raptors-pelicans",
@@ -97,7 +97,7 @@
    "sender": "NBA League Pass",
    "top": true,
    "fav": true,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "2026-12-28_0200_cavaliers-celtics",
@@ -107,7 +107,7 @@
    "titel": "Cavaliers – Celtics",
    "wettbewerb": "NBA",
    "sender": "Sky",
-   "top": false,
+   "top": true,
    "fav": false,
    "glocke": false
   },
@@ -119,9 +119,9 @@
    "titel": "Lions – Giants",
    "wettbewerb": "NFL · Monday Night",
    "sender": "RTL · Sky",
-   "top": false,
+   "top": true,
    "fav": false,
-   "glocke": false
+   "glocke": true
   },
   {
    "id": "2026-12-28_0430_nuggets-timberwolves",
@@ -133,7 +133,7 @@
    "sender": "Sky · League Pass",
    "top": true,
    "fav": true,
-   "glocke": true
+   "glocke": false
   }
  ],
  "woche": [
@@ -157,9 +157,9 @@
    "titel": "Abfahrt Männer in Bormio",
    "wettbewerb": "Ski alpin",
    "sender": "ZDF · Eurosport",
-   "top": true,
+   "top": false,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-mo-1345-3-runde-mit-niko-springer",
@@ -169,9 +169,9 @@
    "titel": "3. Runde mit Niko Springer",
    "wettbewerb": "Darts-WM",
    "sender": "SPORT1 · DAZN",
-   "top": true,
+   "top": false,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-mo-1515-auftaktspringen-frauen-in-oberstdorf",
@@ -192,10 +192,10 @@
    "sport": "fb",
    "titel": "Globe Soccer Awards in Dubai",
    "wettbewerb": "Gala",
-   "sender": "DAZN (kostenlos)",
-   "top": true,
+   "sender": "DAZN",
+   "top": false,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-mo-1745-qualifikation-manner-in-oberstdorf",
@@ -205,9 +205,9 @@
    "titel": "Qualifikation Männer in Oberstdorf",
    "wettbewerb": "Vierschanzentournee",
    "sender": "ZDF",
-   "top": true,
+   "top": false,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-mo-2015-3-runde-mit-humphries-und-van-veen",
@@ -217,9 +217,9 @@
    "titel": "3. Runde mit Humphries und van Veen",
    "wettbewerb": "Darts-WM",
    "sender": "SPORT1 · DAZN",
-   "top": true,
+   "top": false,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-di-0130-raptors-pelicans",
@@ -241,9 +241,9 @@
    "titel": "Cavaliers – Celtics",
    "wettbewerb": "NBA",
    "sender": "Sky",
-   "top": false,
+   "top": true,
    "fav": false,
-   "glocke": false
+   "glocke": true
   },
   {
    "id": "w-di-0215-lions-giants",
@@ -253,9 +253,9 @@
    "titel": "Lions – Giants",
    "wettbewerb": "NFL · Monday Night",
    "sender": "RTL · Sky",
-   "top": false,
+   "top": true,
    "fav": false,
-   "glocke": false
+   "glocke": true
   },
   {
    "id": "w-di-0430-nuggets-timberwolves",
@@ -301,9 +301,9 @@
    "titel": "van Gerwen und erste Achtelfinals",
    "wettbewerb": "Darts-WM",
    "sender": "SPORT1 · DAZN",
-   "top": true,
+   "top": false,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-di-2030-hull-city-leeds-united",
@@ -397,9 +397,9 @@
    "titel": "World Team Challenge auf Schalke",
    "wettbewerb": "Biathlon",
    "sender": "ARD",
-   "top": false,
+   "top": true,
    "fav": false,
-   "glocke": false
+   "glocke": true
   },
   {
    "id": "w-mi-2000-achtelfinale-abend",
@@ -409,9 +409,9 @@
    "titel": "Achtelfinale, Abend",
    "wettbewerb": "Darts-WM",
    "sender": "SPORT1 · DAZN",
-   "top": true,
+   "top": false,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-mi-2030-fulham-arsenal",
@@ -504,7 +504,7 @@
    "sport": "nba",
    "titel": "Timberwolves – Nuggets",
    "wettbewerb": "NBA",
-   "sender": "League Pass · Prime (unbestätigt)",
+   "sender": "NBA League Pass",
    "top": true,
    "fav": true,
    "glocke": true
@@ -529,9 +529,9 @@
    "titel": "Viertelfinale, Nachmittag",
    "wettbewerb": "Darts-WM",
    "sender": "SPORT1 · DAZN",
-   "top": true,
+   "top": false,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-fr-1630-neujahrsspringen-in-garmisch",
@@ -553,9 +553,9 @@
    "titel": "Viertelfinale, Abend",
    "wettbewerb": "Darts-WM",
    "sender": "SPORT1 · DAZN",
-   "top": true,
+   "top": false,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-fr-2100-leeds-united-everton",
@@ -696,7 +696,7 @@
    "sport": "nfl",
    "titel": "Jaguars – Commanders",
    "wettbewerb": "NFL · Week 17",
-   "sender": "Game Pass (TV unbestätigt)",
+   "sender": "Sky · DAZN Game Pass",
    "top": false,
    "fav": false,
    "glocke": false
@@ -720,7 +720,7 @@
    "sport": "nfl",
    "titel": "Chargers – Chiefs",
    "wettbewerb": "NFL · Week 17",
-   "sender": "Game Pass (TV unbestätigt)",
+   "sender": "Sky · DAZN Game Pass",
    "top": false,
    "fav": false,
    "glocke": false
@@ -757,9 +757,9 @@
    "titel": "Drittes Springen in Innsbruck",
    "wettbewerb": "Vierschanzentournee",
    "sender": "ARD",
-   "top": true,
+   "top": false,
    "fav": false,
-   "glocke": true
+   "glocke": false
   },
   {
    "id": "w-so-1730-manchester-city-tottenham",
@@ -852,10 +852,10 @@
    "sport": "nfl",
    "titel": "Patriots – Broncos",
    "wettbewerb": "NFL · Sunday Night",
-   "sender": "RTL",
-   "top": false,
+   "sender": "RTL · Sky",
+   "top": true,
    "fav": false,
-   "glocke": false
+   "glocke": true
   }
  ]
 }
