@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:06:05+01:00",
+ "generated_at": "2026-12-29T18:05:53+01:00",
  "plan_date": "2026-12-29",
  "artifact": "https://claude.ai/artifact/3TGC2HCfZppYEc8S6NZPeP",
  "tag": [
@@ -109,7 +109,7 @@
    "sender": "Sportdigital",
    "top": true,
    "fav": false,
-   "glocke": false
+   "glocke": true
   },
   {
    "id": "2026-12-29_0200_mavericks-heat",
