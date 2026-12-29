@@ -28,6 +28,7 @@ def js_array(html, name):
     s = m.group(1)
     s = re.sub(r"([{,]\s*)([A-Za-z_]\w*)\s*:", r'\1"\2":', s)  # Keys quoten
     s = re.sub(r",(\s*[\]}])", r"\1", s)  # trailing commas
+    s = re.sub(r"(:\s*\[)\s*,", r"\1", s)  # leading comma (JS hole)
     return json.loads(s)
 
 

@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-28T18:05:45+01:00",
- "plan_date": "2026-12-28",
+ "generated_at": "2026-12-29T07:06:05+01:00",
+ "plan_date": "2026-12-29",
  "artifact": "https://claude.ai/artifact/3TGC2HCfZppYEc8S6NZPeP",
  "tag": [
   {
-   "id": "2026-12-28_0945_riesenslalom-frauen-in-gosau",
-   "start": "2026-12-28T09:45:00+01:00",
-   "ende": "2026-12-28T11:45:00+01:00",
+   "id": "2026-12-29_1000_slalom-frauen-in-gosau",
+   "start": "2026-12-29T10:00:00+01:00",
+   "ende": "2026-12-29T12:00:00+01:00",
    "sport": "ot",
-   "titel": "Riesenslalom Frauen in Gosau",
+   "titel": "Slalom Frauen in Gosau",
    "wettbewerb": "Ski alpin",
    "sender": "ZDF · Eurosport",
    "top": false,
@@ -16,11 +16,11 @@
    "glocke": false
   },
   {
-   "id": "2026-12-28_1130_abfahrt-manner-in-bormio",
-   "start": "2026-12-28T11:30:00+01:00",
-   "ende": "2026-12-28T13:30:00+01:00",
+   "id": "2026-12-29_1130_super-g-manner-in-bormio",
+   "start": "2026-12-29T11:30:00+01:00",
+   "ende": "2026-12-29T13:30:00+01:00",
    "sport": "ot",
-   "titel": "Abfahrt Männer in Bormio",
+   "titel": "Super-G Männer in Bormio",
    "wettbewerb": "Ski alpin",
    "sender": "ZDF · Eurosport",
    "top": false,
@@ -28,11 +28,11 @@
    "glocke": false
   },
   {
-   "id": "2026-12-28_1345_3-runde-mit-niko-springer",
-   "start": "2026-12-28T13:45:00+01:00",
-   "ende": "2026-12-28T15:45:00+01:00",
+   "id": "2026-12-29_1345_3-runde-mit-max-hopp",
+   "start": "2026-12-29T13:45:00+01:00",
+   "ende": "2026-12-29T15:45:00+01:00",
    "sport": "ot",
-   "titel": "3. Runde mit Niko Springer",
+   "titel": "3. Runde mit Max Hopp",
    "wettbewerb": "Darts-WM",
    "sender": "SPORT1 · DAZN",
    "top": false,
@@ -40,47 +40,23 @@
    "glocke": false
   },
   {
-   "id": "2026-12-28_1515_auftaktspringen-frauen-in-oberstdorf",
-   "start": "2026-12-28T15:15:00+01:00",
-   "ende": "2026-12-28T17:15:00+01:00",
+   "id": "2026-12-29_1630_auftaktspringen-manner-in-oberstdorf",
+   "start": "2026-12-29T16:30:00+01:00",
+   "ende": "2026-12-29T18:30:00+01:00",
    "sport": "ot",
-   "titel": "Auftaktspringen Frauen in Oberstdorf",
-   "wettbewerb": "Skispringen",
-   "sender": "ZDF",
-   "top": false,
-   "fav": false,
-   "glocke": false
-  },
-  {
-   "id": "2026-12-28_1600_globe-soccer-awards-in-dubai",
-   "start": "2026-12-28T16:00:00+01:00",
-   "ende": "2026-12-28T17:55:00+01:00",
-   "sport": "fb",
-   "titel": "Globe Soccer Awards in Dubai",
-   "wettbewerb": "Gala",
-   "sender": "DAZN",
-   "top": false,
-   "fav": false,
-   "glocke": false
-  },
-  {
-   "id": "2026-12-28_1745_qualifikation-manner-in-oberstdorf",
-   "start": "2026-12-28T17:45:00+01:00",
-   "ende": "2026-12-28T19:45:00+01:00",
-   "sport": "ot",
-   "titel": "Qualifikation Männer in Oberstdorf",
+   "titel": "Auftaktspringen Männer in Oberstdorf",
    "wettbewerb": "Vierschanzentournee",
-   "sender": "ZDF",
-   "top": false,
+   "sender": "ZDF · Eurosport 1",
+   "top": true,
    "fav": false,
    "glocke": false
   },
   {
-   "id": "2026-12-28_2015_3-runde-mit-humphries-und-van-veen",
-   "start": "2026-12-28T20:15:00+01:00",
-   "ende": "2026-12-28T22:15:00+01:00",
+   "id": "2026-12-29_2015_van-gerwen-und-achtelfinals",
+   "start": "2026-12-29T20:15:00+01:00",
+   "ende": "2026-12-29T22:15:00+01:00",
    "sport": "ot",
-   "titel": "3. Runde mit Humphries und van Veen",
+   "titel": "van Gerwen und Achtelfinals",
    "wettbewerb": "Darts-WM",
    "sender": "SPORT1 · DAZN",
    "top": false,
@@ -88,51 +64,75 @@
    "glocke": false
   },
   {
-   "id": "2026-12-28_0130_raptors-pelicans",
-   "start": "2026-12-29T01:30:00+01:00",
-   "ende": "2026-12-29T04:00:00+01:00",
-   "sport": "nba",
-   "titel": "Raptors – Pelicans",
-   "wettbewerb": "NBA",
-   "sender": "NBA League Pass",
-   "top": true,
-   "fav": true,
-   "glocke": false
-  },
-  {
-   "id": "2026-12-28_0200_cavaliers-celtics",
-   "start": "2026-12-29T02:00:00+01:00",
-   "ende": "2026-12-29T04:30:00+01:00",
-   "sport": "nba",
-   "titel": "Cavaliers – Celtics",
-   "wettbewerb": "NBA",
+   "id": "2026-12-29_2030_hull-city-leeds-united",
+   "start": "2026-12-29T20:30:00+01:00",
+   "ende": "2026-12-29T22:25:00+01:00",
+   "sport": "fb",
+   "titel": "Hull City – Leeds United",
+   "wettbewerb": "Premier League",
    "sender": "Sky",
-   "top": true,
+   "top": false,
    "fav": false,
    "glocke": false
   },
   {
-   "id": "2026-12-28_0215_lions-giants",
-   "start": "2026-12-29T02:15:00+01:00",
-   "ende": "2026-12-29T05:35:00+01:00",
-   "sport": "nfl",
-   "titel": "Lions – Giants",
-   "wettbewerb": "NFL · Monday Night",
-   "sender": "RTL · Sky",
+   "id": "2026-12-29_2030_tottenham-brighton",
+   "start": "2026-12-29T20:30:00+01:00",
+   "ende": "2026-12-29T22:25:00+01:00",
+   "sport": "fb",
+   "titel": "Tottenham – Brighton",
+   "wettbewerb": "Premier League",
+   "sender": "Sky",
+   "top": false,
+   "fav": false,
+   "glocke": false
+  },
+  {
+   "id": "2026-12-29_2115_everton-manchester-city",
+   "start": "2026-12-29T21:15:00+01:00",
+   "ende": "2026-12-29T23:10:00+01:00",
+   "sport": "fb",
+   "titel": "Everton – Manchester City",
+   "wettbewerb": "Premier League",
+   "sender": "Sky",
    "top": true,
    "fav": false,
    "glocke": true
   },
   {
-   "id": "2026-12-28_0430_nuggets-timberwolves",
-   "start": "2026-12-29T04:30:00+01:00",
-   "ende": "2026-12-29T07:00:00+01:00",
-   "sport": "nba",
-   "titel": "Nuggets – Timberwolves",
-   "wettbewerb": "NBA",
-   "sender": "Sky · League Pass",
+   "id": "2026-12-29_2145_benfica-sporting",
+   "start": "2026-12-29T21:45:00+01:00",
+   "ende": "2026-12-29T23:40:00+01:00",
+   "sport": "fb",
+   "titel": "Benfica – Sporting",
+   "wettbewerb": "Liga Portugal",
+   "sender": "Sportdigital",
    "top": true,
-   "fav": true,
+   "fav": false,
+   "glocke": false
+  },
+  {
+   "id": "2026-12-29_0200_mavericks-heat",
+   "start": "2026-12-30T02:00:00+01:00",
+   "ende": "2026-12-30T04:30:00+01:00",
+   "sport": "nba",
+   "titel": "Mavericks – Heat",
+   "wettbewerb": "NBA",
+   "sender": "Sky",
+   "top": false,
+   "fav": false,
+   "glocke": false
+  },
+  {
+   "id": "2026-12-29_0430_lakers-rockets",
+   "start": "2026-12-30T04:30:00+01:00",
+   "ende": "2026-12-30T07:00:00+01:00",
+   "sport": "nba",
+   "titel": "Lakers – Rockets",
+   "wettbewerb": "NBA",
+   "sender": "Sky",
+   "top": false,
+   "fav": false,
    "glocke": false
   }
  ],
@@ -222,18 +222,6 @@
    "glocke": false
   },
   {
-   "id": "w-di-0130-raptors-pelicans",
-   "start": "2026-12-29T01:30:00+01:00",
-   "ende": "2026-12-29T04:00:00+01:00",
-   "sport": "nba",
-   "titel": "Raptors – Pelicans",
-   "wettbewerb": "NBA",
-   "sender": "NBA League Pass",
-   "top": true,
-   "fav": true,
-   "glocke": true
-  },
-  {
    "id": "w-di-0200-cavaliers-celtics",
    "start": "2026-12-29T02:00:00+01:00",
    "ende": "2026-12-29T04:30:00+01:00",
@@ -254,7 +242,7 @@
    "wettbewerb": "NFL · Monday Night",
    "sender": "RTL · Sky",
    "top": true,
-   "fav": false,
+   "fav": true,
    "glocke": true
   },
   {
@@ -462,18 +450,6 @@
    "glocke": false
   },
   {
-   "id": "w-do-0130-raptors-wizards",
-   "start": "2026-12-31T01:30:00+01:00",
-   "ende": "2026-12-31T04:00:00+01:00",
-   "sport": "nba",
-   "titel": "Raptors – Wizards",
-   "wettbewerb": "NBA",
-   "sender": "NBA League Pass",
-   "top": true,
-   "fav": true,
-   "glocke": true
-  },
-  {
    "id": "w-do-1400-silvesterspringen-frauen-in-garmisch",
    "start": "2026-12-31T14:00:00+01:00",
    "ende": "2026-12-31T16:00:00+01:00",
@@ -568,18 +544,6 @@
    "top": false,
    "fav": false,
    "glocke": false
-  },
-  {
-   "id": "w-sa-0130-raptors-clippers",
-   "start": "2027-01-02T01:30:00+01:00",
-   "ende": "2027-01-02T04:00:00+01:00",
-   "sport": "nba",
-   "titel": "Raptors – Clippers",
-   "wettbewerb": "NBA",
-   "sender": "NBA League Pass",
-   "top": true,
-   "fav": true,
-   "glocke": true
   },
   {
    "id": "w-sa-1330-brighton-manchester-united",
@@ -822,6 +786,18 @@
    "glocke": true
   },
   {
+   "id": "w-so-2225-bears-lions",
+   "start": "2027-01-03T22:25:00+01:00",
+   "ende": "2027-01-04T01:45:00+01:00",
+   "sport": "nfl",
+   "titel": "Bears – Lions",
+   "wettbewerb": "NFL · Week 17",
+   "sender": "RTL · Sky · DAZN Game Pass",
+   "top": true,
+   "fav": true,
+   "glocke": true
+  },
+  {
    "id": "w-so-0100-raptors-lakers",
    "start": "2027-01-04T01:00:00+01:00",
    "ende": "2027-01-04T03:30:00+01:00",
@@ -829,9 +805,9 @@
    "titel": "Raptors – Lakers",
    "wettbewerb": "NBA",
    "sender": "NBA League Pass",
-   "top": true,
-   "fav": true,
-   "glocke": true
+   "top": false,
+   "fav": false,
+   "glocke": false
   },
   {
    "id": "w-so-0100-timberwolves-spurs",
