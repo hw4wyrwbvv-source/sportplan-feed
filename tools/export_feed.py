@@ -85,7 +85,15 @@ def main():
             if not e[0][:2].isdigit():
                 continue  # Zeit offen
             hh = int(e[0][:2])
-            d = pd + timedelta(days=1) if (sec.get("id") == "nacht" or hh < 6) else pd
+            nacht = str(sec.get("id", "")).startswith("nacht")
+            m = re.match(r"\D*(\d{1,2})\.(\d{1,2})\.", sec.get("dm", ""))
+            if m:  # dm ist das Datum, an dem die Events des Abschnitts laufen
+                dd, mo = int(m.group(1)), int(m.group(2))
+                d = date(pd.year + (1 if mo < pd.month - 6 else 0), mo, dd)
+                if hh < 6 and not nacht:
+                    d += timedelta(days=1)
+            else:
+                d = pd + timedelta(days=1) if (nacht or hh < 6) else pd
             tag.append(ev(e, d, pd, alerts))
 
     woche = []

@@ -1,8 +1,44 @@
 {
- "generated_at": "2026-12-31T07:06:05+01:00",
+ "generated_at": "2026-12-31T07:06:34+01:00",
  "plan_date": "2026-12-31",
  "artifact": "https://claude.ai/artifact/3TGC2HCfZppYEc8S6NZPeP",
  "tag": [
+  {
+   "id": "2026-12-31_0130_fiesta-bowl-utah-miami",
+   "start": "2026-12-31T01:30:00+01:00",
+   "ende": "2026-12-31T03:30:00+01:00",
+   "sport": "ot",
+   "titel": "Fiesta Bowl: Utah – Miami",
+   "wettbewerb": "College Football Playoff",
+   "sender": "DAZN",
+   "top": true,
+   "fav": false,
+   "glocke": true
+  },
+  {
+   "id": "2026-12-31_0200_chicago-bulls-boston-celtics",
+   "start": "2026-12-31T02:00:00+01:00",
+   "ende": "2026-12-31T04:30:00+01:00",
+   "sport": "nba",
+   "titel": "Chicago Bulls – Boston Celtics",
+   "wettbewerb": "NBA",
+   "sender": "League Pass",
+   "top": false,
+   "fav": false,
+   "glocke": false
+  },
+  {
+   "id": "2026-12-31_0400_golden-state-warriors-houston-rockets",
+   "start": "2026-12-31T04:00:00+01:00",
+   "ende": "2026-12-31T06:30:00+01:00",
+   "sport": "nba",
+   "titel": "Golden State Warriors – Houston Rockets",
+   "wettbewerb": "NBA",
+   "sender": "League Pass",
+   "top": false,
+   "fav": false,
+   "glocke": false
+  },
   {
    "id": "2026-12-31_1210_spengler-cup-finale",
    "start": "2026-12-31T12:10:00+01:00",
@@ -88,30 +124,6 @@
    "glocke": true
   },
   {
-   "id": "2026-12-31_0130_fiesta-bowl-utah-miami",
-   "start": "2027-01-01T01:30:00+01:00",
-   "ende": "2027-01-01T03:30:00+01:00",
-   "sport": "ot",
-   "titel": "Fiesta Bowl: Utah – Miami",
-   "wettbewerb": "College Football Playoff",
-   "sender": "DAZN",
-   "top": true,
-   "fav": false,
-   "glocke": true
-  },
-  {
-   "id": "2026-12-31_0200_chicago-bulls-boston-celtics",
-   "start": "2027-01-01T02:00:00+01:00",
-   "ende": "2027-01-01T04:30:00+01:00",
-   "sport": "nba",
-   "titel": "Chicago Bulls – Boston Celtics",
-   "wettbewerb": "NBA",
-   "sender": "League Pass",
-   "top": false,
-   "fav": false,
-   "glocke": false
-  },
-  {
    "id": "2026-12-31_0200_oklahoma-city-thunder-miami-heat",
    "start": "2027-01-01T02:00:00+01:00",
    "ende": "2027-01-01T04:30:00+01:00",
@@ -134,18 +146,6 @@
    "top": true,
    "fav": true,
    "glocke": true
-  },
-  {
-   "id": "2026-12-31_0400_golden-state-warriors-houston-rockets",
-   "start": "2027-01-01T04:00:00+01:00",
-   "ende": "2027-01-01T06:30:00+01:00",
-   "sport": "nba",
-   "titel": "Golden State Warriors – Houston Rockets",
-   "wettbewerb": "NBA",
-   "sender": "League Pass",
-   "top": false,
-   "fav": false,
-   "glocke": false
   }
  ],
  "woche": [
