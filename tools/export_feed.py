@@ -89,7 +89,7 @@ def main():
             m = re.match(r"\D*(\d{1,2})\.(\d{1,2})\.", sec.get("dm", ""))
             if m:  # dm ist das Datum, an dem die Events des Abschnitts laufen
                 dd, mo = int(m.group(1)), int(m.group(2))
-                d = date(pd.year + (1 if mo < pd.month - 6 else 0), mo, dd)
+                d = date(pd.year + (1 if mo < pd.month - 6 else -1 if mo > pd.month + 6 else 0), mo, dd)
                 if hh < 6 and not nacht:
                     d += timedelta(days=1)
             else:
@@ -101,7 +101,7 @@ def main():
     # Jahr/Monat aus "2.11." + Plandatum ableiten
     for sec in wd:
         dd, mo = map(int, sec["dm"].strip(".").split(".")[:2])
-        yr = pd.year + (1 if mo < pd.month - 6 else 0)
+        yr = pd.year + (1 if mo < pd.month - 6 else -1 if mo > pd.month + 6 else 0)
         base = date(yr, mo, dd)
         for e in sec["ev"]:
             if not e[0][:2].isdigit():
